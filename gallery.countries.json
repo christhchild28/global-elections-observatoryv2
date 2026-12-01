@@ -75,6 +75,21 @@
   "also": "europe eu parliament"
  },
  {
+  "id": "spain",
+  "name": "Spain",
+  "region": "Europe",
+  "election": "29 November 2026 general election",
+  "href": "spain/",
+  "thumb": "spain",
+  "pills": [
+   "2026",
+   "Parliamentary",
+   "Briefing"
+  ],
+  "also": "europe eu congress españa cortes",
+  "units": "52 constituencies for seats; 8,000+ towns. One hexagon = one seat."
+ },
+ {
   "id": "new-zealand",
   "name": "New Zealand",
   "region": "Oceania",

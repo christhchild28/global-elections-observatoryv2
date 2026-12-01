@@ -12,9 +12,9 @@ PAGES = [
     ('usa/2024', 'usa-2024', 'brazil/'),
     ('brazil', 'brazil', 'trinidad-tobago/'),
     ('trinidad-tobago', 'trinidad-tobago', 'bulgaria/'),
-    ('bulgaria', 'bulgaria', 'new-zealand/'),
+    ('bulgaria', 'bulgaria', 'spain/'),
 ]
-LABEL = {'brazil/': 'Brazil', 'trinidad-tobago/': 'Trinidad and Tobago', 'bulgaria/': 'Bulgaria', 'new-zealand/': 'New Zealand', 'usa/': 'USA midterms', 'usa/2024/': 'USA 2024'}
+LABEL = {'brazil/': 'Brazil', 'trinidad-tobago/': 'Trinidad and Tobago', 'bulgaria/': 'Bulgaria', 'spain/': 'Spain', 'new-zealand/': 'New Zealand', 'usa/': 'USA midterms', 'usa/2024/': 'USA 2024'}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap" rel="stylesheet">')
 CSS = """/*v2-chrome*/
