@@ -218,7 +218,7 @@ function ui(){document.documentElement.lang=lang;
  for(const [k,s] of [['in','m_zoom_in'],['out','m_zoom_out'],['all','m_reset']]){const b=document.querySelector(`[data-z="${k}"]`);b.setAttribute('aria-label',t(s));b.title=t(s)}
  $('hint').textContent=t(lv==='town'?'m_hint':'m_hint_area');
  legend();
- $('notes').innerHTML=[t('provisional'),t('review_banner'),t('m_nolist_note'),t('m_lists_only'),t('fa_note'),t('m_note_acc',{err:pc(TW._warp.median,0)}),t('m_note_small'),t('m_note_left'),t('m_shares'),t('sources'),t('m_bounds')].map(x=>`<p>${x}</p>`).join('');
+ $('notes').innerHTML=[t('provisional'),t('m_nolist_note'),t('m_lists_only'),t('fa_note'),t('m_note_acc',{err:pc(TW._warp.median,0)}),t('m_note_small'),t('m_note_left'),t('m_shares'),t('sources'),t('m_bounds'),...(lang==='en'?[]:[t('review_banner')])].map(x=>`<p>${x}</p>`).join('');
  $('back').textContent=t('m_provpage');$('topback').textContent=t('m_backart');
  $('natline').textContent=t('geo_seats')+': PSOE '+NAT.PSOE+' · PP '+NAT.PP+' · UPN–PP '+NAT.UPN+' · Vox '+NAT.VOX+' ›';card()}
 const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
