@@ -34,7 +34,7 @@ table.full th,table.full td{padding:5px 3px;border-bottom:1px solid var(--line);
 <div id="find"><input id="q" type="search" autocomplete="off"><div id="res"></div></div>
 <div id="keytop"></div>
 <div id="wrap"><canvas id="c" role="img"></canvas><div id="zoom"><button data-z="in">+</button><button data-z="out">−</button><button data-z="all">⤢</button></div></div>
-<div id="now" aria-live="polite"></div><div id="key"></div><p class="mut" id="hint"></p><p class="mut" id="rkey"></p>
+<div id="now" aria-live="polite"></div><div id="key"></div><p class="mut" id="hint"></p>
 <div id="card"></div><div id="full"></div>
 <p class="mut" id="notes"></p><p class="mut"><a id="back"  href="../#towns"></a></p>
 </main>
@@ -213,7 +213,6 @@ function ui(){document.documentElement.lang=lang;
  $('find').hidden=lv!=='town';$('gsel').hidden=lv==='town';
  if(lv!=='town'){const keys=[...new Set(Object.keys(A.prov).map(p=>keyOf(p)))].sort((a,b)=>gname(a).localeCompare(gname(b),lang)),first=t(lv==='prov'?'m_pick_prov':'m_pick_reg');
   $('gsel').setAttribute('aria-label',first);$('gsel').innerHTML=`<option value="">${first}</option>`+keys.map(g=>`<option value="${g}" ${g===gk?'selected':''}>${gname(g)}</option>`).join('')}
- $('rkey').textContent=lv==='town'?'':t('region_key')+': '+Object.entries(CODE).sort((a,b)=>a[1].localeCompare(b[1])).map(([r,c])=>c+' '+rname(r)).join(' · ');
  $('q').placeholder=t('m_search');$('q').setAttribute('aria-label',t('m_search'));cv.setAttribute('aria-label',t('m_title'));
  for(const [k,s] of [['in','m_zoom_in'],['out','m_zoom_out'],['all','m_reset']]){const b=document.querySelector(`[data-z="${k}"]`);b.setAttribute('aria-label',t(s));b.title=t(s)}
  $('hint').textContent=t(lv==='town'?'m_hint':'m_hint_area');
